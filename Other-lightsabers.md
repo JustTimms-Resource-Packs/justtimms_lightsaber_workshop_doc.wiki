@@ -1,5 +1,3 @@
-## Other Lightsabers
-
 ### Baylan Skoll
 | Name | OFF | ON|
 |:--------------:|:---------:|:------------:|
