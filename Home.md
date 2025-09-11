@@ -2,6 +2,27 @@
 JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.17–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
 
 #### **NOTE**: Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.
+
+<details>
+  <summary>❓How does it work?</summary>
+  
+If you want to get one of our custom items you need to get yourself an anvil and the required item.
+
+***Example**: I want to get Luke Skywalker’s Green Lightsaber. In order to get it I need to place any sword or a stick in the first slot and then change the name of it. It doesn’t require an enchantment.*
+
+<img src="https://i.imgur.com/8qkKvsq.png" alt="Example" width="314" height="148"><br>
+</details>
+<details>
+  <summary>⚙️Recommended settings (When using OptiFine)</summary>
+  
+Video Settings -> Quality...
+- Custom Items: **ON**
+- Emissive Textures: **ON**
+
+Video Settings -> Animations...
+- Terrain Animated: **ON**
+</details>
+<br>
 <br>
 
 ## [🗡️](https://emojipedia.org/dagger) Compatible Items
