@@ -31,3 +31,23 @@ A: For Minecraft version 1.17–1.21.4, this pack requires either OptiFine or CI
 <summary>Q: What lightsabers are in the resource pack?</summary>
 
 A: You can find all the lightsabers [here](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki) in the documentation.
+
+</details>
+<details>
+<summary>Q: How does the pack structure work?</summary>
+
+A: This resource pack is multi-version compatible so that in 1.17-1.21.4 the game uses another file location than 1.21.5+ so that it only uses the OptiFine CIT in those versions.
+
+</details>
+<details>
+<summary>Q: Can I join my 1.21.5+ world in 1.21.4 or below?</summary>
+
+A: No, all lightsabers will lose their name and you will need to rename them again.
+
+</details>
+<details>
+<summary>Q: What shader pack do you use?</summary>
+
+A: I used Complementary Shaders with bloom **ON**.
+
+</details>
