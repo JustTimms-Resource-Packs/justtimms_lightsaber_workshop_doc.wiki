@@ -1,5 +1,9 @@
 ![Header](https://i.imgur.com/ZiFt0Za.png)<br>
 JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.17–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
+
+Explore the galaxy's most legendary weapons by downloading JustTimm's Lightsaber Workshop, available on [Modrinth](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop) and [PlanetMinecraft](https://www.planetminecraft.com/texture-pack/justtimm-s-lightsaber-workshop-5845496/)!
+
+**NOTE: Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.**
 <br>
 <details>
   <summary>❓How does it work?</summary>
@@ -20,10 +24,6 @@ Video Settings -> Quality...
 Video Settings -> Animations...
 - Terrain Animated: **ON**
 </details>
-
-<br>
-
-**NOTE: Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.**
 
 <br>
 
