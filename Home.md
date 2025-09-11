@@ -76,3 +76,20 @@ A: No, all lightsabers will lose their name and you will need to rename them aga
 A: I used Complementary Shaders with bloom **ON**.
 
 </details>
+
+<br>
+
+## 🤔Terms of use
+You are **free** to:
+- Use this pack on your server.
+- Alter the pack for personal use.
+- Combine with other packs for personal use and play.
+- Use this pack in YouTube videos. _(Credit is appreciated)_
+
+You are **NOT** allowed to:
+- Claim ownership over the textures/models in this pack.
+- Reupload the entire resource pack elsewhere.
+- Redistribute unedited individual assets from the pack without permission and credit.
+- Redistribute edited assets from the pack without permission and credit.
+
+Thanks in advance.
