@@ -61,7 +61,7 @@ A: You can find all the lightsabers [here](https://github.com/JustTimmsAdditions
 <details>
 <summary>Q: How does the pack structure work?</summary>
 
-A: This resource pack is multi-version compatible so that in 1.17-1.21.4 the game uses another file location than 1.21.5+ so that it only uses the OptiFine CIT in those versions.
+A: This resource pack is multi-version compatible so that in 1.17-1.21.4 the game uses another file location than 1.21.5+ so that it only uses OptiFine CIT in 1.17-1.21.4 and vanilla CIT in 1.21.5+.
 
 </details>
 <details>
