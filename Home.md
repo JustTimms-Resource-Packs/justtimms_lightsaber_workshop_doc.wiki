@@ -30,7 +30,7 @@ Video Settings -> Animations...
 ## [🗡️](https://emojipedia.org/dagger) Compatible Items
 This is a list of all the items that you can rename in an anvil to get a lightsaber.
 
-| Item| Type |  1.17-1.21.4 | 1.21.5+ |
+| Item | Type |  1.17-1.21.4 | 1.21.5+ |
 |:-:|:-:|:-:|:-:|
 | Stick | Hilt | ✅ | ✅ |
 | Wooden Sword | Hilt & blade | ✅ | ✅ |
