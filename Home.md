@@ -29,7 +29,26 @@ Video Settings -> Animations...
 
 <br>
 
-## [🗡️](https://emojipedia.org/dagger) Compatible Items
+## 🗂️ Table of Contents
+
+- [Home](Home)
+- [Lightsabers](Home)
+  - [Ahsoka Tano](Ahsoka-Tano)
+  - [Anakin Skywalker](Anakin-Skywalker)
+  - [Asajj Ventress](Asajj-Ventress)
+  - [Cal Kestis](Cal-Kestis)
+  - [Darth Maul](Darth-Maul)
+  - [Ezra Bridger](Ezra-Bridger)
+  - [Luke Skywalker](Luke-Skywalker)
+  - [Obi Wan Kenobi](Obi-Wan-Kenobi)
+  - [Pong Krell](Pong-Krell)
+  - [Qimir & The Stranger](Qimir-&-The-Stranger)
+  - [Rey](Rey)
+  - [Training](Training)
+  - [Other Lightsabers](Other-lightsabers)
+- [Planned](Planned)
+
+## 🗡️ Compatible Items
 This is a list of all the items that you can rename in an anvil to get a lightsaber.
 
 | Item | Type |  1.17-1.21.4 | 1.21.5+ |
