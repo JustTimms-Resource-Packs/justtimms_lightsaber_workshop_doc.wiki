@@ -51,6 +51,8 @@ Video Settings -> Animations...
   - [Other Lightsabers](Other-lightsabers)
 - [Planned](Planned)
 
+<br>
+
 ## 🗡️ Compatible Items
 This is a list of all the items that you can rename in an anvil to get a lightsaber.
 
