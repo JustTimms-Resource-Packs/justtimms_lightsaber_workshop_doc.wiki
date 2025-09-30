@@ -33,6 +33,8 @@ Video Settings -> Animations...
 
 - [Home](Home)
   - [Compatible Items](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#%EF%B8%8F-compatible-items)
+  - [FAQ](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#-faq)
+  - [Terms of use](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#terms-of-use)
 - [Lightsabers](Home)
   - [Ahsoka Tano](Ahsoka-Tano)
   - [Anakin Skywalker](Anakin-Skywalker)
