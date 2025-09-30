@@ -49,7 +49,7 @@ Video Settings -> Animations...
   - [Rey](Rey)
   - [Training](Training)
   - [Other Lightsabers](Other-lightsabers)
-- [Planned](Planned)
+- [Planned Lightsabes](Planned Lightsabers)
 
 <br>
 
