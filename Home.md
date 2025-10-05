@@ -3,10 +3,6 @@ JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsa
 
 Explore the galaxy's most legendary weapons by downloading JustTimm's Lightsaber Workshop, available on [Modrinth](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop) and [PlanetMinecraft](https://www.planetminecraft.com/texture-pack/justtimm-s-lightsaber-workshop-5845496/)!
 
-***
-
-⚠️ **NOTE: Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.**
-<br>
 <details>
   <summary>❓How does it work?</summary>
   
@@ -28,6 +24,11 @@ Video Settings -> Animations...
 </details>
 
 <br>
+
+> [!NOTE]
+> Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need > to rename them again.
+
+---
 
 ## 🗂️ Table of Contents
 
