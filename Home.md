@@ -26,7 +26,7 @@ Video Settings -> Animations...
 <br>
 
 > [!NOTE]
-> Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need > to rename them again.
+> Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.
 
 ---
 
