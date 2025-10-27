@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/ZiFt0Za.png)
 | Name | OFF | ON|
 |:--:|:--:|:--:|
 | **Obi-Wan Kenobi's Lightsaber (Padawan)** | <img src="https://i.imgur.com/CN2unIY.png" width="121" height="121"> | <img src="https://i.imgur.com/FYOKfGF.png" width="192" height="192"> |
