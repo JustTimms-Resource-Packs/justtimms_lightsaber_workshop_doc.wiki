@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/ZiFt0Za.png)
 | Name | OFF | ON|
 |:--:|:--:|:--:|
 | **Cal Kestis' Lightsaber (Padawan)** | <img src="https://i.imgur.com/2WAKVLV.png" width="121" height="121"> | <img src="https://i.imgur.com/tRtvcWG.png" width="192" height="192"> |
