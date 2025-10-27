@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/ZiFt0Za.png)
 | Name | OFF | ON|
 |:--:|:--:|:--:|
 | **Luke Skywalker's Lightsaber (Episode IV)** | <img src="https://i.imgur.com/km3lryD.png" width="121" height="121"> | <img src="https://i.imgur.com/ZHOo4jC.png" width="192" height="192"> | 
