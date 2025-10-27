@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/ZiFt0Za.png)
 | Name | OFF | ON|
 |:--:|:--:|:--:|
 | **Asajj Ventress' Lightsaber (Assassin)**<br><br>**Asajj Ventress' Shoto Lightsaber (Assassin)** | <img src="https://i.imgur.com/C6ihP4N.png" width="121" height="121"> | <img src="https://i.imgur.com/NZaVoVw.png" width="192" height="192"> |
