@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/ZiFt0Za.png)
 ### Baylan Skoll
 | Name | OFF | ON|
 |:--:|:--:|:--:|
