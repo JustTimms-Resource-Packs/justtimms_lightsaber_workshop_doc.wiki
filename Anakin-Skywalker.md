@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/ZiFt0Za.png)
 | Name | OFF | ON|
 |:--:|:--:|:--:|
 | **Anakin Skywalker's Lightsaber (Padawan)** | <img src="https://i.imgur.com/uY9ROhM.png" width="121" height="121"> | <img src="https://i.imgur.com/rIjer2C.png" width="192" height="192"> |
