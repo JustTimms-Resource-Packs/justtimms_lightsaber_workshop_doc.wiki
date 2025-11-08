@@ -5,7 +5,7 @@
 
 
 
-JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.17–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
+JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.20.2–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
 
 Explore the galaxy's most legendary weapons by downloading JustTimm's Lightsaber Workshop, available on [Modrinth](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop) and [PlanetMinecraft](https://www.planetminecraft.com/texture-pack/justtimm-s-lightsaber-workshop-5845496/)!
 
@@ -32,7 +32,7 @@ Video Settings -> Animations...
 <br>
 
 > [!NOTE]
-> Don't join a 1.21.5+ world in 1.17-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.
+> Don't join a 1.21.5+ world in 1.20.2-1.21.4 where you used this resource pack because all lightsabers will lose their name and you will need to rename them again.
 
 ---
 
@@ -63,7 +63,7 @@ Video Settings -> Animations...
 ## 🗡️ Compatible Items
 This is a list of all the items that you can rename in an anvil to get a lightsaber.
 
-| Item | Type |  1.17-1.21.4 | 1.21.5+ |
+| Item | Type |  1.20.2-1.21.4 | 1.21.5+ |
 |:-:|:-:|:-:|:-:|
 | Stick | Hilt | ✅ | ✅ |
 | Wooden Sword | Hilt & blade | ✅ | ✅ |
@@ -82,7 +82,7 @@ This is a list of all the items that you can rename in an anvil to get a lightsa
 <details>
 <summary>Q: Do I need OptiFine or CITResewn for this pack to work?</summary>
 
-A: For Minecraft version 1.17–1.21.4, this pack requires either OptiFine or CIT Resewn. Starting from 1.21.5, you don’t need either one, and everything works just as before.
+A: For Minecraft version 1.20.2–1.21.4, this pack requires either OptiFine or CIT Resewn. Starting from 1.21.5, you don’t need either one, and everything works just as before.
 
 </details>
 <details>
@@ -94,7 +94,7 @@ A: You can find all the lightsabers [here](https://github.com/JustTimmsAdditions
 <details>
 <summary>Q: How does the pack structure work?</summary>
 
-A: This resource pack is multi-version compatible, so that the game uses multiple file locations, so that it only uses OptiFine CIT in 1.17–1.21.4 and vanilla CIT in 1.21.5+.
+A: This resource pack is multi-version compatible, so that the game uses multiple file locations, so that it only uses OptiFine CIT in 1.20.2–1.21.4 and vanilla CIT in 1.21.5+.
 
 </details>
 <details>
