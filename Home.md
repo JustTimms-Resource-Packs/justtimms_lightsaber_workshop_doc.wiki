@@ -1,9 +1,13 @@
 ![Header](https://i.imgur.com/ZiFt0Za.png)<br>
-![Modrinth Downloads](https://img.shields.io/modrinth/dt/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A&link=https%3A%2F%2Fmodrinth.com%2Fresourcepack%2Fjusttimms-lightsaber-workshop) ![Modrinth Followers](https://img.shields.io/modrinth/followers/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A&link=https%3A%2F%2Fmodrinth.com%2Fresourcepack%2Fjusttimms-lightsaber-workshop)
- ![Modrinth Version](https://img.shields.io/modrinth/v/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A&link=https%3A%2F%2Fmodrinth.com%2Fresourcepack%2Fjusttimms-lightsaber-workshop) ![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A&link=https%3A%2F%2Fmodrinth.com%2Fresourcepack%2Fjusttimms-lightsaber-workshop) ![Static Badge](https://img.shields.io/badge/54-0?style=for-the-badge&label=Unique%20Lightsaber%20hilts&labelColor=26292F&color=17b85a) ![Discord](https://img.shields.io/discord/738674569195290734?style=for-the-badge&logo=discord&label=Discord%20Server&labelColor=26292F&color=5865F2&link=https%3A%2F%2Fdiscord.com%2Finvite%2FrunTSv2)
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
+[![Modrinth Followers](https://img.shields.io/modrinth/followers/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
+[![YouTube](https://img.shields.io/youtube/channel/subscribers/UCV4vHsM-p6GXsJTU-S7GSLQ?style=for-the-badge&logo=youtube&label=YouTube&labelColor=26292F&color=FF0033)](https://www.youtube.com/channel/UCV4vHsM-p6GXsJTU-S7GSLQ)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@justtimms_resource_packs)
+[![Discord](https://img.shields.io/discord/738674569195290734?style=for-the-badge&logo=discord&logoColor=white&label=Discord&labelColor=26292F&color=5865F2)](https://discord.com/invite/runTSv2)
 
-
-
+[![Static Badge](https://img.shields.io/badge/54-0?style=for-the-badge&label=Unique%20Lightsaber%20hilts&labelColor=26292F&color=17b85a)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
+[![Modrinth Version](https://img.shields.io/modrinth/v/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
+[![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 
 JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.20.2–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
 
