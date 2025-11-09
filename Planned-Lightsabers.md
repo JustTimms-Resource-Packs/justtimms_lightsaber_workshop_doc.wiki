@@ -33,8 +33,8 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Eeth Koth's Lightsaber  
 - Eno Cordova's Lightsaber  
 - Even Piell's Lightsaber  
-- Ezra Bridger's Lightsaber (Ahsoka show, no name yet)  
-- General Grievous's Lightsabers (copy of other sabers)  
+- Ezra Bridger's Lightsaber (Ahsoka show) 
+- General Grievous's Lightsabers
 - Gungi's Lightsaber  
 - Kelleran Beq's Lightsaber  
 - Kit Fisto's Lightsaber  
