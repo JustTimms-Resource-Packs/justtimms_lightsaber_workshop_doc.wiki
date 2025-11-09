@@ -1,3 +1,4 @@
+![Header](https://i.imgur.com/ZiFt0Za.png)
 ## ⚔️ Planned Lightsabers
 
 - Yord Fandar's Lightsaber  
