@@ -46,7 +46,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Santari Khri's Lightsaber  
 - Shaak Ti's Lightsaber  
 - Shin Hati's Lightsaber  
-- Sifo-Dyas's Lightsaber  
+- Sifo-Dyas' Lightsaber
 - Stellan Gios's Lightsaber  
 - Tera Sinube's Lightsaber  
 - Yaddle's Lightsaber  
