@@ -8,7 +8,7 @@
 Is there a (canon) lightsaber not in this list? Send me a message in our [Discord](https://discord.com/invite/runTSv2) server!
 
 <br>
-
+Here are all the lightsabers I have planned for the future:
 - Yord Fandar's Lightsaber  
 - Tasi Lowa's Lightsaber  
 - Aayla Secura's Lightsaber  
