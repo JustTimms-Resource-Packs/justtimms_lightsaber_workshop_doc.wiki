@@ -37,8 +37,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - General Grievous's Lightsabers
 - Gungi's Lightsaber  
 - Kelleran Beq's Lightsaber  
-- Kit Fisto's Lightsaber  
-- Leia Organa's Lightsaber  
+- Kit Fisto's Lightsaber
 - Luminara Unduli's Lightsaber  
 - Plo Koon's Lightsaber  
 - Rey Skywalker's Lightsaber  
