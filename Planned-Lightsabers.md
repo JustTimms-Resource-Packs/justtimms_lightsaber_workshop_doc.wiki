@@ -11,52 +11,52 @@ Is there a _(canon)_ lightsaber not in this list? Send me a message in our [Disc
 
 Here are all the lightsabers I have planned for future updates _(names are not final)_:
 
-- Yord Fandar's Lightsaber  
-- Tasi Lowa's Lightsaber  
-- Aayla Secura's Lightsaber  
-- Adi Gallia's Lightsaber  
-- Asajj Ventress' Lightsaber (Padawan)  
-- Barriss Offee's Lightsaber  
-- Ben Solo's Lightsaber  
-- Cal Kestis' / Jaro Tapal's Lightsaber (Broken)  
-- Cal Kestis' Lightsaber (+Cere)  
-- Cere Junda's Lightsaber  
-- Cere Junda's Lightsaber (Survivor)  
-- Chandrila Star Line Lightsaber (Star Cruiser)  
-- Dagan Gera's Lightsaber (Double Blade)  
-- Dagan Gera's Lightsaber (Red)  
-- Dagan Gera's Lightsaber (Yellow)  
-- Dark Rey's Lightsaber  
-- Darth Maul's Lightsaber (Rebels)  
-- Darth Revan's Lightsaber  
-- Depa Billaba's Lightsaber  
-- Eeth Koth's Lightsaber  
-- Eno Cordova's Lightsaber  
-- Even Piell's Lightsaber  
-- Ezra Bridger's Lightsaber (Ahsoka show) 
-- General Grievous's Lightsabers
-- Gungi's Lightsaber  
-- Kelleran Beq's Lightsaber  
-- Kit Fisto's Lightsaber
-- Luminara Unduli's Lightsaber  
-- Plo Koon's Lightsaber  
-- Rey Skywalker's Lightsaber  
-- Saesee Tiin's Lightsaber  
-- Santari Khri's Lightsaber  
-- Shaak Ti's Lightsaber  
-- Shin Hati's Lightsaber  
-- Sifo-Dyas' Lightsaber
-- Stellan Gios's Lightsaber  
-- Tera Sinube's Lightsaber  
-- Yaddle's Lightsaber  
-- Rig Nema's Lightsaber  
-- Lyco Strata's Lightsaber  
-- Inquisitor from Tales of the Underworld  
-- Saesee Tinn's Lightsaber  
-- First Brother's Lightsaber / Marrok's Lightsaber  
-- Third Sister's Lightsaber / Trilla's Lightsaber  
-- Fourth Sister's Lightsaber / Lyn Rakish's Lightsaber  
-- Fifth Brother's Lightsaber  
-- Seventh Sister's Lightsaber  
-- Eighth Brother's Lightsaber  
+- Aayla Secura's Lightsaber
+- Adi Gallia's Lightsaber
+- Asajj Ventress' Lightsaber (Padawan)
+- Barriss Offee's Lightsaber
+- Ben Solo's Lightsaber
+- Cal Kestis' / Jaro Tapal's Lightsaber (Broken)
+- Cal Kestis' Lightsaber (+Cere)
+- Cere Junda's Lightsaber
+- Cere Junda's Lightsaber (Survivor)
+- Chandrila Star Line Lightsaber (Star Cruiser)
+- Dagan Gera's Lightsaber (Double Blade)
+- Dagan Gera's Lightsaber (Red)
+- Dagan Gera's Lightsaber (Yellow)
+- Dark Rey's Lightsaber
+- Darth Maul's Lightsaber (Rebels)
+- Darth Revan's Lightsaber
+- Depa Billaba's Lightsaber
+- Eeth Koth's Lightsaber
+- Eighth Brother's Lightsaber
 - Eleventh Brother's Lightsaber
+- Eno Cordova's Lightsaber
+- Even Piell's Lightsaber
+- Ezra Bridger's Lightsaber (Ahsoka show)
+- Fifth Brother's Lightsaber
+- First Brother's Lightsaber / Marrok's Lightsaber
+- Fourth Sister's Lightsaber / Lyn Rakish's Lightsaber
+- General Grievous's Lightsabers
+- Gungi's Lightsaber
+- Inquisitor from Tales of the Underworld
+- Kelleran Beq's Lightsaber
+- Kit Fisto's Lightsaber
+- Lyco Strata's Lightsaber
+- Luminara Unduli's Lightsaber
+- Plo Koon's Lightsaber
+- Rey Skywalker's Lightsaber
+- Rig Nema's Lightsaber
+- Saesee Tiin's Lightsaber
+- Saesee Tinn's Lightsaber
+- Santari Khri's Lightsaber
+- Shaak Ti's Lightsaber
+- Shin Hati's Lightsaber
+- Sifo-Dyas' Lightsaber
+- Seventh Sister's Lightsaber
+- Stellan Gios's Lightsaber
+- Tasi Lowa's Lightsaber
+- Tera Sinube's Lightsaber
+- Third Sister's Lightsaber / Trilla's Lightsaber
+- Yaddle's Lightsaber
+- Yord Fandar's Lightsaber
