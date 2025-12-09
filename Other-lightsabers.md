@@ -124,6 +124,18 @@
 
 <br>
 
+### Leia Organa
+| Name | OFF | ON|
+|:--:|:--:|:--:|
+| **Leia Organa's Lightsaber** | <img src="https://i.imgur.com/FpWw8nv.png" width="121" height="121"> | <img src="https://i.imgur.com/adL5hHJ.png" width="192" height="192"> |
+> *Blades do not look exactly the same ingame.*
+
+<br>
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+<br>
+
 ### Mace Windu
 | Name | OFF | ON|
 |:--:|:--:|:--:|
