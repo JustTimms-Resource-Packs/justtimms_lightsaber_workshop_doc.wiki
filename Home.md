@@ -79,8 +79,8 @@ This is a list of all the items that you can rename in an anvil to get a lightsa
 | Golden Sword | Hilt & blade | ✅ | ✅ |
 | Diamond Sword | Hilt & blade | ✅ | ✅ |
 | Netherite Sword | Hilt & blade | ✅ | ✅ |
-| Bow<br>_"Ezra Bridger's Lightsaber (Padawan)"_ only | Hilt _(Blaster mode)_ | ✅ | ✅ |
 | Shield | Hilt & blade | ✅ | ✅ |
+| Bow<br>_"Ezra Bridger's Lightsaber (Padawan)"_ only | Hilt _(Blaster mode)_ | ✅ | ✅ |
 | Crossbow<br>_"Ezra Bridger's Lightsaber (Padawan)"_ only | Hilt _(Blaster mode)_ | ❌ _#PLANNED_ | ❌ _#PLANNED_ |
 <br>
 
