@@ -56,7 +56,7 @@ Video Settings -> Animations...
   - [Ezra Bridger](Ezra-Bridger)
   - [Inquisitors](Inquisitors)
   - [Luke Skywalker](Luke-Skywalker)
-  - [Obi Wan Kenobi](Obi-Wan-Kenobi)
+  - [Obi-Wan Kenobi](Obi‐Wan-Kenobi)
   - [Pong Krell](Pong-Krell)
   - [Qimir & The Stranger](Qimir-&-The-Stranger)
   - [Rey](Rey)
