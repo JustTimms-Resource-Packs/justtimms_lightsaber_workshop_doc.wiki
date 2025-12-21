@@ -85,8 +85,6 @@
 
 ***
 
-<br>
-
 ### Count Dooku / Lord Tyranus
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -96,8 +94,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Dark Saber
 | Name | OFF | ON|
@@ -153,8 +149,6 @@
 
 ***
 
-<br>
-
 ### Indara
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -164,8 +158,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Jaro Tapal
 | Name | OFF | ON|
@@ -177,8 +169,6 @@
 
 ***
 
-<br>
-
 ### Jecki Lon
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -188,8 +178,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Ki-Adi-Mundi
 | Name | OFF | ON|
@@ -201,8 +189,6 @@
 
 ***
 
-<br>
-
 ### Kylo Ren
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -212,8 +198,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Leia Organa
 | Name | OFF | ON|
@@ -291,8 +275,6 @@
 
 ***
 
-<br>
-
 ### Quinlan Vos
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -314,8 +296,6 @@
 
 ***
 
-<br>
-
 ### Sabrine Wren
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -325,8 +305,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Savage Opress
 | Name | OFF | ON|
@@ -338,8 +316,6 @@
 
 ***
 
-<br>
-
 ### Tak Rennod / Jod Na Nawood / Wim
 | Name | OFF | ON|
 |:--:|:--:|:--:|
@@ -349,8 +325,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Torbin
 | Name | OFF | ON|
@@ -381,8 +355,6 @@
 <br>
 
 ***
-
-<br>
 
 ### Yoda
 | Name | OFF | ON|
