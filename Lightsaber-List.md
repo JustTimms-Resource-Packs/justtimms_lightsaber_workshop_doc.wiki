@@ -317,7 +317,6 @@
 ***
 
 ### Second Sister
-### Second Sister
 | Name | OFF | ON|
 |:--:|:--:|:--:|
 | **Second Sister's Lightsaber (Full Ring)** | <img src="https://i.imgur.com/wfBkbu0.png" width="121" height="121"> | <img src="https://i.imgur.com/GdGmaye.png" width="192" height="192"> | 
