@@ -371,6 +371,6 @@
 | **Yoda's Lightsaber** | <img src="https://i.imgur.com/FRfhmOa.png" width="121" height="121"> | <img src="https://i.imgur.com/5f7XjQh.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-<br>
-
-🔼 [Back to top](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List#-index)
+<p align="right">
+  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List#-index">Back to top</a> 🔼
+</p>
