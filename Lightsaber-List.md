@@ -373,4 +373,4 @@
 
 <br>
 
-[Back to top](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List#-index)
+🔼 [Back to top](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List#-index)
