@@ -10,7 +10,7 @@
 
 ***
 
-## Charackters
+## 🧑‍🤝‍🧑 Charackters
 ### Ahsoka Tano
 | Name | OFF | ON|
 |:--:|:--:|:--:|
