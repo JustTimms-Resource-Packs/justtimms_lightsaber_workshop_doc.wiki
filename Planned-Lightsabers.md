@@ -47,7 +47,6 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Plo Koon's Lightsaber
 - Rey Skywalker's Lightsaber
 - Rig Nema's Lightsaber
-- Saesee Tiin's Lightsaber
 - Saesee Tinn's Lightsaber
 - Santari Khri's Lightsaber
 - Shaak Ti's Lightsaber
