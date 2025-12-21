@@ -372,5 +372,5 @@
 > *Blades do not look exactly the same ingame.*
 
 <p align="right">
-  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List">Back to top</a> 🔼
+  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List#-index">Back to top</a> 🔼
 </p>
