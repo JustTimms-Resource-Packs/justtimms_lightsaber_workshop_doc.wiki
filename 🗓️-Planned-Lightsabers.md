@@ -28,6 +28,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Darth Maul's Lightsaber (Rebels)
 - Darth Revan's Lightsaber
 - Depa Billaba's Lightsaber
+- Dooku's Lightsaber
 - Eeth Koth's Lightsaber
 - Eighth Brother's Lightsaber
 - Eleventh Brother's Lightsaber
@@ -41,6 +42,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Gungi's Lightsaber
 - Inquisitor from Tales of the Underworld
 - Kelleran Beq's Lightsaber
+- Kelnacca's Lightsbaber
 - Kit Fisto's Lightsaber
 - Lyco Strata's Lightsaber
 - Luminara Unduli's Lightsaber
