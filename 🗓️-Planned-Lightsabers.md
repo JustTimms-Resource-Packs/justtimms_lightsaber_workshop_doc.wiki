@@ -54,6 +54,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Sifo-Dyas' Lightsaber
 - Seventh Sister's Lightsaber
 - Stellan Gios's Lightsaber
+- Taron Malicos's Lightsaber / Taron Malicos's Shoto Lightsaber
 - Tasi Lowa's Lightsaber
 - Tera Sinube's Lightsaber
 - Third Sister's Lightsaber / Trilla's Lightsaber
