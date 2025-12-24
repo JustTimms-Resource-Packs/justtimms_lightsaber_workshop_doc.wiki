@@ -48,7 +48,7 @@ Video Settings -> Animations...
   - [Terms of use](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#terms-of-use)
 - [Lightsaber List](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List)
 - [Planned Lightsabers](Planned-Lightsabers)
-- [Statistics](Statistics)
+- [Statistics](📊-Statistics)
 
 <br>
 
