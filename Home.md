@@ -40,19 +40,6 @@ Video Settings -> Animations...
 
 ---
 
-## 🗂️ Table of Contents
-
-- [Home](Home)
-  - [Compatible Items](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#%EF%B8%8F-compatible-items)
-  - [FAQ](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#-faq)
-  - [Terms of use](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#terms-of-use)
-- [Lightsaber List](⚔️-Lightsaber-List)
-- [Recommended Projects](✨-Recommended-Projects)
-- [Statistics](📊-Statistics)
-- [Planned Lightsabers](🗓️-Planned-Lightsabers)
-
-<br>
-
 ## 🗡️ Compatible Items
 This is a list of all the items that you can rename in an anvil to get a lightsaber.
 
