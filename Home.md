@@ -46,9 +46,10 @@ Video Settings -> Animations...
   - [Compatible Items](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#%EF%B8%8F-compatible-items)
   - [FAQ](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#-faq)
   - [Terms of use](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#terms-of-use)
-- [Lightsaber List](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/Lightsaber-List)
-- [Planned Lightsabers](Planned-Lightsabers)
+- [Lightsaber List](⚔️-Lightsaber-List)
+- [Recommended Projects](✨-Recommended-Projects)
 - [Statistics](📊-Statistics)
+- [Planned Lightsabers](🗓️-Planned-Lightsabers)
 
 <br>
 
