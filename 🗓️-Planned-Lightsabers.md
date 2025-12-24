@@ -13,6 +13,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 
 - Aayla Secura's Lightsaber
 - Adi Gallia's Lightsaber
+- Agen Kolar's Lightsaber
 - Asajj Ventress' Lightsaber (Padawan)
 - Barriss Offee's Lightsaber
 - Ben Solo's Lightsaber
@@ -21,6 +22,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Cere Junda's Lightsaber
 - Cere Junda's Lightsaber (Survivor)
 - Chandrila Star Line Lightsaber (Star Cruiser)
+- Coleman Trebor's Lightsaber
 - Dagan Gera's Lightsaber (Double Blade)
 - Dagan Gera's Lightsaber (Red)
 - Dagan Gera's Lightsaber (Yellow)
@@ -40,25 +42,29 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Fourth Sister's Lightsaber / Lyn Rakish's Lightsaber
 - General Grievous's Lightsabers
 - Gungi's Lightsaber
+- Ima-Gun Di's Lightsaber
 - Inquisitor from Tales of the Underworld
 - Kelleran Beq's Lightsaber
 - Kelnacca's Lightsbaber
 - Kit Fisto's Lightsaber
 - Lyco Strata's Lightsaber
 - Luminara Unduli's Lightsaber
+- Nahdar Vebb's Lightsaber
+- Oppo Rancisis’ Lightsaber
 - Plo Koon's Lightsaber
 - Rey Skywalker's Lightsaber
 - Rig Nema's Lightsaber
 - Saesee Tinn's Lightsaber
 - Santari Khri's Lightsaber
+- Seventh Sister's Lightsaber
 - Shaak Ti's Lightsaber
 - Shin Hati's Lightsaber
 - Sifo-Dyas' Lightsaber
-- Seventh Sister's Lightsaber
 - Stellan Gios's Lightsaber
 - Taron Malicos's Lightsaber / Taron Malicos's Shoto Lightsaber
 - Tasi Lowa's Lightsaber
 - Tera Sinube's Lightsaber
 - Third Sister's Lightsaber / Trilla's Lightsaber
 - Yaddle's Lightsaber
+- Yarael Poof’s Lightsaber
 - Yord Fandar's Lightsaber
