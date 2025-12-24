@@ -66,5 +66,5 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Tera Sinube's Lightsaber
 - Third Sister's Lightsaber / Trilla's Lightsaber
 - Yaddle's Lightsaber
-- Yarael Poof’s Lightsaber
+- Yarael Poof's Lightsaber
 - Yord Fandar's Lightsaber
