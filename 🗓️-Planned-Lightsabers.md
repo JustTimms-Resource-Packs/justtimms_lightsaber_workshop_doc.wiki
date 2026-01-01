@@ -19,6 +19,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Ben Solo's Lightsaber
 - Cal Kestis' / Jaro Tapal's Lightsaber (Broken)
 - Cal Kestis' Lightsaber (+Cere)
+Cal Kestis' Lightsaber (Shattered)
 - Cere Junda's Lightsaber
 - Cere Junda's Lightsaber (Survivor)
 - Chandrila Star Line Lightsaber (Star Cruiser)
