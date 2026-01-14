@@ -16,6 +16,7 @@ To get the most immersive lightsaber experience, consider pairing this resource 
 <br>
 
 ## 🎨 Resource packs
+- [Fresh Animations: Player Extension](https://modrinth.com/resourcepack/fa-player-extension) by FreshLX
 - [Cresh: A Star Wars UI Overhaul](https://modrinth.com/resourcepack/cresh) by Sindavar
 - [Fishy's Astromech Wolves](https://modrinth.com/resourcepack/astromech-wolves) by Fishysalmon02
 
