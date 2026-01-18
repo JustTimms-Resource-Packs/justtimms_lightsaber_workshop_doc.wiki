@@ -32,3 +32,4 @@ To get the most immersive lightsaber experience, consider pairing this resource 
 - [Galaxy's Edge](https://www.planetminecraft.com/project/minecraft-galaxy-s-edge) by Equinox77
 - [~TATOOINE - STAR WARS~](https://www.planetminecraft.com/project/streaminged-s-tatooine-map-star-wars/) by EddyFromOuterSpace
 - [The Battle of Christophsis (Star Wars)](https://www.planetminecraft.com/project/the-battle-of-christophsis/) by MinecraftMegabuilding _(💰Patreon)_
+- [CORUSCANT | STAR WARS](https://www.planetminecraft.com/project/coruscant-star-wars-map-miniature-v-2-revamped/) by arzwqs _(💰Patreon)_
