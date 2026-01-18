@@ -31,4 +31,4 @@ To get the most immersive lightsaber experience, consider pairing this resource 
 - [The Battle of Crait v2](https://www.patreon.com/posts/battle-of-crait-130960605) by TomOnMars _(💰Patreon)_
 - [Galaxy's Edge](https://www.planetminecraft.com/project/minecraft-galaxy-s-edge) by Equinox77
 - [~TATOOINE - STAR WARS~](https://www.planetminecraft.com/project/streaminged-s-tatooine-map-star-wars/) by EddyFromOuterSpace
-- [The Battle of Christophsis](https://www.planetminecraft.com/project/the-battle-of-christophsis/) by MinecraftMegabuilding _(💰Patreon)_
+- [The Battle of Christophsis (Star Wars)](https://www.planetminecraft.com/project/the-battle-of-christophsis/) by MinecraftMegabuilding _(💰Patreon)_
