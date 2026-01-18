@@ -23,7 +23,7 @@ To get the most immersive lightsaber experience, consider pairing this resource 
 <br>
 
 ## 🗺️ Maps
-- [STAR WARS Coruscant Jedi Temple V2](https://www.planetminecraft.com/project/star-wars-coruscant-jedi-temple-5049593/) by Yvent
+- [STAR WARS Coruscant Jedi Temple](https://www.planetminecraft.com/project/star-wars-coruscant-jedi-temple-5049593/) by Yvent
 - [The Battle of Geonosis](https://www.patreon.com/posts/battle-of-109546251) by TomOnMars _(💰Patreon)_
 - [Battle of Kashyyyk Planetary Diorama](https://www.patreon.com/posts/battle-of-114592775) by TomOnMars _(💰Patreon)_
 - [Munificent vs Venator Battle](https://www.patreon.com/posts/munificent-vs-126214512) by TomOnMars _(💰Patreon)_
