@@ -86,7 +86,7 @@ A: No, all lightsabers will lose their name and you will need to rename them aga
 <details>
 <summary>Q: What shader pack do you use?</summary>
 
-A: I used Complementary Shaders with bloom **ON**.
+A: I used Complementary Shaders with bloom **ON** and RP Support on **SEUS PBR**.
 
 </details>
 
