@@ -31,6 +31,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Darth Maul's Lightsaber (Rebels)
 - Darth Revan's Lightsaber
 - Depa Billaba's Lightsaber
+- Devon Izara's Lightsaber (Maul Shadow Lord)
 - Dooku's Lightsaber
 - Eeth Koth's Lightsaber
 - Eighth Brother's Lightsaber
