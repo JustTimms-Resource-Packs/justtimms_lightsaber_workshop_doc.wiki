@@ -16,6 +16,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Agen Kolar's Lightsaber
 - Asajj Ventress' Lightsaber (Padawan)
 - Barriss Offee's Lightsaber
+- Bastila Shan's Lightsaber
 - Ben Solo's Lightsaber
 - Cal Kestis' / Jaro Tapal's Lightsaber (Broken)
 - Cal Kestis' Lightsaber (+Cere)
@@ -28,8 +29,10 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Dagan Gera's Lightsaber (Red)
 - Dagan Gera's Lightsaber (Yellow)
 - Dark Rey's Lightsaber
+- Darth Malak's Lightsaber
 - Darth Maul's Lightsaber (Rebels)
-- Darth Revan's Lightsaber
+- Darth Revan's Lightsaber (Purple)
+- Darth Revan's Lightsaber (Red)
 - Depa Billaba's Lightsaber
 - Devon Izara's Lightsaber (Maul Shadow Lord)
 - Dooku's Lightsaber
@@ -47,6 +50,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Gungi's Lightsaber
 - Ima-Gun Di's Lightsaber
 - Inquisitor from Tales of the Underworld
+- Jolie Bindo's Lightsaber
 - Kelleran Beq's Lightsaber
 - Kelnacca's Lightsbaber
 - Kit Fisto's Lightsaber
