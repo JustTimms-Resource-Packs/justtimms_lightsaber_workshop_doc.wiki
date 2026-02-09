@@ -42,7 +42,6 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Eleventh Brother's Lightsaber
 - Eno Cordova's Lightsaber
 - Even Piell's Lightsaber
-- Ezra Bridger's Lightsaber (Ahsoka show)
 - Fifth Brother's Lightsaber
 - First Brother's Lightsaber / Marrok's Lightsaber
 - Fourth Sister's Lightsaber / Lyn Rakish's Lightsaber
