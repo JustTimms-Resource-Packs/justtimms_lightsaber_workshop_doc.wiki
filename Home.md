@@ -5,7 +5,7 @@
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@justtimms_resource_packs)
 [![Discord](https://img.shields.io/discord/738674569195290734?style=for-the-badge&logo=discord&logoColor=white&label=Discord&labelColor=26292F&color=5865F2)](https://discord.com/invite/runTSv2)
 
-[![Unique Lightsaber Hilts](https://img.shields.io/badge/55-0?style=for-the-badge&label=Unique%20Lightsaber%20hilts&labelColor=26292F&color=17b85a)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
+[![Unique Lightsaber Hilts](https://img.shields.io/badge/56-0?style=for-the-badge&label=Unique%20Lightsaber%20hilts&labelColor=26292F&color=17b85a)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![Modrinth Version](https://img.shields.io/modrinth/v/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 
