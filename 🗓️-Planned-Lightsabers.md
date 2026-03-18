@@ -5,7 +5,7 @@
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@justtimms_resource_packs)
 [![Discord](https://img.shields.io/discord/738674569195290734?style=for-the-badge&logo=discord&logoColor=white&label=Discord&labelColor=26292F&color=5865F2)](https://discord.com/invite/runTSv2)
 ## ⚔️ Planned Lightsabers
-Is there a _(canon)_ lightsaber not on this list? Send me a message in our [Discord](https://discord.com/invite/runTSv2) server!
+Is there a _(canon)_ lightsaber not on this list? Send me a message in our [Discord Server](https://discord.com/invite/runTSv2)!
 
 <br>
 
