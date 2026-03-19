@@ -36,7 +36,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Depa Billaba's Lightsaber
 - Devon Izara's Lightsaber (Maul Shadow Lord)
 - Dooku's Lightsaber
-- Eeko-Dio-Daki's Lightsaber (Maul Shadow Lord)
+- Eeko-Dio Daki's Lightsaber (Maul Shadow Lord)
 - Eeth Koth's Lightsaber
 - Eighth Brother's Lightsaber
 - Eleventh Brother's Lightsaber
