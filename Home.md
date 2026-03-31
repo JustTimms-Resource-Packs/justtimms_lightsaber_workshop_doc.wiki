@@ -20,7 +20,7 @@ If you want to get one of our custom items you need to get yourself an anvil and
 
 ***Example**: You want to get Luke Skywalker’s green lightsaber. To do this, You need to place any item listed [here](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki#%EF%B8%8F-compatible-items) in the first slot and then rename it—making sure to look up the correct name in the [documentation](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List). No enchantment is required.*
 
-<img src="https://i.imgur.com/8qkKvsq.png" alt="Example" width="314" height="148"><br>
+<img src="https://i.imgur.com/zvRW9Ql.png" alt="Template" width="314" height="148"><br>
 </details>
 <details>
   <summary>⚙️Recommended settings (When using OptiFine)</summary>
