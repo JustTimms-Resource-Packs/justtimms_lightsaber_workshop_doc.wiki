@@ -24,6 +24,8 @@
 
 ***
 
+<br>
+
 ### Anakin Skywalker
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -31,9 +33,19 @@
 | **Anakin Skywalker's Lightsaber (Jedi Knight)**<br><br>**Anakin Skywalker's Lightsaber (Red)** | <img src="https://i.imgur.com/tkbSmt1.png" width="121" height="121"> | <img src="https://i.imgur.com/Qv9sRGZ.png" width="192" height="192"> <img src="https://i.imgur.com/SHVYfgf.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.2 | `Skywalker Lightsaber` |
+| V1.2.1 - 1.5.1 | `Anakin Skywalker's Lightsaber (Episode III)` |
+| V1.6 | `Anakin Skywalker's Lightsaber (Jedi Knight)` |
+
 <br>
 
 ***
+
+<br>
 
 ### Asajj Ventress
 | Name | OFF | ON |
@@ -47,6 +59,8 @@
 
 ***
 
+<br>
+
 ### Baylan Skoll
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -56,6 +70,8 @@
 <br>
 
 ***
+
+<br>
 
 ### Cal Kestis
 | Name | OFF | ON |
@@ -69,9 +85,18 @@
 > *Blades do not look exactly the same ingame.*<br>
 > **Cal Kestis' Lightsaber (Rebuild) & Cal Kestis' Lightsaber (Inquisitor) have the same hilt as Jaro Tapall.*
 
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.1 - V1.8 | `Cal kestis' Lightsaber` |
+| V1.9 | `Cal kestis' Lightsaber (Rebuild)` |
+
 <br>
 
 ***
+
+<br>
 
 ### Caleb Dume / Kanan Jarrus
 | Name | OFF | ON |
@@ -83,6 +108,8 @@
 
 ***
 
+<br>
+
 ### Count Dooku / Lord Tyranus
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -92,6 +119,8 @@
 <br>
 
 ***
+
+<br>
 
 ### Dark Saber
 | Name | OFF | ON |
@@ -103,6 +132,8 @@
 
 ***
 
+<br>
+
 ### Darth Maul
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -111,9 +142,23 @@
 | **Darth Maul's Lightsaber (Reforged)** | <img src="https://i.imgur.com/cA6sovy.png" width="121" height="121"> | <img src="https://i.imgur.com/7rVz7sV.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.5.1 | `Darth Maul's Lightsaber (Episode I)` |
+| V1.6 | `Darth Maul's Lightsaber (Apprentice)` |
+
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V2.9 | `Darth Maul's Lightsaber (Single Blade)` |
+| V2.9.1 | `Darth Maul's Lightsaber (Vengeance)` |
+
 <br>
 
 ***
+
+<br>
 
 ### Darth Vader
 | Name | OFF | ON |
@@ -125,6 +170,8 @@
 
 ***
 
+<br>
+
 ### Ezra Bridger
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -133,9 +180,18 @@
 | **Ezra Bridger's Lightsaber (Nomad)** | <img src="https://i.imgur.com/E3CdFof.png" width="121" height="121"> | <img src="https://i.imgur.com/24ODTrL.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.3 - V1.3.1 | `Ezra Bridger's Lightsaber (Blue)` |
+| V1.4 | `Ezra Bridger's Lightsaber (Padawan)` |
+
 <br>
 
 ***
+
+<br>
 
 ### Grand Inquisuitor
 | Name | OFF | ON |
@@ -148,6 +204,8 @@
 
 ***
 
+<br>
+
 ### Indara
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -157,6 +215,8 @@
 <br>
 
 ***
+
+<br>
 
 ### Jaro Tapal
 | Name | OFF | ON |
@@ -168,6 +228,8 @@
 
 ***
 
+<br>
+
 ### Jecki Lon
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -177,6 +239,8 @@
 <br>
 
 ***
+
+<br>
 
 ### Ki-Adi-Mundi
 | Name | OFF | ON |
@@ -188,6 +252,8 @@
 
 ***
 
+<br>
+
 ### Kylo Ren
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -197,6 +263,8 @@
 <br>
 
 ***
+
+<br>
 
 ### Leia Organa
 | Name | OFF | ON |
@@ -208,6 +276,7 @@
 
 ***
 
+
 ### Luke Skywalker
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -215,6 +284,20 @@
 | **Luke Skywalker's Lightsaber (Episode V)** | <img src="https://i.imgur.com/Bs15pbW.png" width="121" height="121"> | <img src="https://i.imgur.com/ueNSvFc.png" width="192" height="192"> |
 | **Luke Skywalker's Lightsaber (Jedi Knight)** | <img src="https://i.imgur.com/GJHMZV6.png" width="121" height="121"> | <img src="https://i.imgur.com/OMSvR3u.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
+
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.2 | `Luke Skywalker's Lightsaber` |
+| V1.2.1 - V2.9 | `Luke Skywalker's Lightsaber (Green)` |
+| V2.9.1 | `Luke Skywalker's Lightsaber (Jedi Knight)` |
+
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.2 | `Skywalker Lightsaber` |
+| V1.2.1 - 1.5.1 | `Luke Skywalker's Lightsaber (Blue)` |
+| V1.6 | `Anakin Skywalker's Lightsaber (Jedi Knight)` |
 
 <br>
 
@@ -237,6 +320,13 @@
 | **Obi-Wan Kenobi's Lightsaber (Jedi Knight)** | <img src="https://i.imgur.com/sVYJ3RS.png" width="121" height="121"> | <img src="https://i.imgur.com/XPB7un4.png" width="192" height="192"> |
 | **Obi-Wan Kenobi's Lightsaber (Jedi Master)** | <img src="https://i.imgur.com/3FvRmtQ.png" width="121" height="121"> | <img src="https://i.imgur.com/SXUqTXa.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
+
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.5.1 | `Obi-Wan Kenobi's Lightsaber (Episode III)` |
+| V1.6 | `Obi-Wan Kenobi's Lightsaber (Jedi Master)` |
 
 <br>
 
@@ -290,6 +380,18 @@
 | **Rey's Lightsaber (Blue)** <br>**Same hilt as Luke Skywalker’s Lightsaber (Episode V)* | <img src="https://i.imgur.com/Bs15pbW.png" width="121" height="121"> | <img src="https://i.imgur.com/ueNSvFc.png" width="192" height="192"> | 
 | **Rey's Lightsaber (Reforged)** | <img src="https://i.imgur.com/5Lvaq4y.png" width="121" height="121"> | <img src="https://i.imgur.com/LMdHJms.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
+
+#### 🔄 History
+An overview of lightsaber name changes across various versions of the pack.
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.2 | `Skywalker Lightsaber` |
+| V1.2.1 | `Rey's Lightsaber (Blue)` |
+
+| Version | Name |
+|:--:|:--:|
+| V1.0 - V1.2 | `Skywalker Lightsaber (Reforged)` |
+| V1.2.1 | `Rey's Lightsaber (Reforged)` |
 
 <br>
 
