@@ -293,12 +293,6 @@ An overview of lightsaber name changes across various versions of the pack.
 | V1.2.1 - V2.9 | `Luke Skywalker's Lightsaber (Green)` |
 | V2.9.1 | `Luke Skywalker's Lightsaber (Jedi Knight)` |
 
-| Version | Name |
-|:--:|:--:|
-| V1.0 - V1.2 | `Skywalker Lightsaber` |
-| V1.2.1 - 1.5.1 | `Luke Skywalker's Lightsaber (Blue)` |
-| V1.6 | `Anakin Skywalker's Lightsaber (Jedi Knight)` |
-
 <br>
 
 ***
