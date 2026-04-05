@@ -275,7 +275,7 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
-
+<br>
 
 ### Luke Skywalker
 | Name | OFF | ON |
@@ -303,6 +303,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Mace Windu
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -312,6 +314,8 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+
+<br>
 
 ### Obi-Wan Kenobi
 | Name | OFF | ON |
@@ -332,6 +336,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Pong Krell
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -341,6 +347,8 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+
+<br>
 
 ### Qimir / The Stranger
 | Name | OFF | ON |
@@ -353,6 +361,7 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+<br>
 
 ### Qui-Gon Jinn
 | Name | OFF | ON |
@@ -364,6 +373,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Quinlan Vos
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -373,6 +384,8 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+
+<br>
 
 ### Rey
 | Name | OFF | ON |
@@ -397,6 +410,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Sabrine Wren
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -407,6 +422,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Savage Opress
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -416,6 +433,8 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+
+<br>
 
 ### Second Sister
 | Name | OFF | ON |
@@ -428,6 +447,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Tak Rennod / Jod Na Nawood / Wim
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -437,6 +458,8 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+
+<br>
 
 ### Torbin
 | Name | OFF | ON |
@@ -448,6 +471,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Training
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -458,6 +483,8 @@ An overview of lightsaber name changes across various versions of the pack.
 
 ***
 
+<br>
+
 ### Vernestra Rwoh
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -467,6 +494,8 @@ An overview of lightsaber name changes across various versions of the pack.
 <br>
 
 ***
+
+<br>
 
 ### Yoda
 | Name | OFF | ON |
