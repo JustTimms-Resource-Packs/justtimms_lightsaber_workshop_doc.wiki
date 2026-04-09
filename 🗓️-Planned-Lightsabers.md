@@ -31,6 +31,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Dark Rey's Lightsaber
 - Darth Malak's Lightsaber
 - Darth Maul's Lightsaber (Rebels)
+- Darth Nihilus' lightsaber
 - Darth Revan's Lightsaber (Purple)
 - Darth Revan's Lightsaber (Red)
 - Depa Billaba's Lightsaber
