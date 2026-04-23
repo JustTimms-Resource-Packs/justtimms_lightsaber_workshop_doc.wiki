@@ -332,3 +332,11 @@
 
 <p><span style="font-size: 14px;">+ UPDATE [1.0]</span><br /><span style="font-size: 14px;"> By: JustTimm</span></p>
 <p><span style="font-size: 14px;"><strong>Additions</strong></span><br /><span style="font-size: 14px;">- Skywalker Lightsaber</span><br /><span style="font-size: 14px;">- Skywalker Lightsaber (Reforged)</span><br /><span style="font-size: 14px;">- Darth Maul's Lightsaber (Episode I)</span><br /><span style="font-size: 14px;">- Darth Maul's Lightsaber (Single Blade)</span><br /><span style="font-size: 14px;">- Luke Skywalker's Lightsaber</span><br /><span style="font-size: 14px;">- Obi-Wan Kenobi's Lightsaber</span><br /><span style="font-size: 14px;">- Dark Saber</span><br /><span style="font-size: 14px;">- Count Dooku's Lightsaber</span><br /><span style="font-size: 14px;">- Ahsoka Tano's Lightsaber (Green/Blue)</span><br /><span style="font-size: 14px;">- Ahsoka Tano's Shoto Lightsaber (Green/Blue)</span><br /><span style="font-size: 14px;">- Darth Vader's Lightsaber</span></p>
+
+
+<p align="right">
+  <a href="
+<p align="right">
+  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#-index">Back to top</a> 🔼
+</p>">Back to top</a> 🔼
+</p>
