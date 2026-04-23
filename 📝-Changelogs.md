@@ -335,8 +335,5 @@
 
 
 <p align="right">
-  <a href="
-<p align="right">
-  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#-index">Back to top</a> 🔼
-</p>">Back to top</a> 🔼
+  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%F0%9F%93%9D-Changelogs#-changelogs">Back to top</a> 🔼
 </p>
