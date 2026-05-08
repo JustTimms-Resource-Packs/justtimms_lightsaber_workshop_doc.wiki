@@ -9,7 +9,7 @@
 [![Modrinth Version](https://img.shields.io/modrinth/v/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 
-JustTimm's Lightsaber Workshop is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.20.2–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
+**JustTimm's Lightsaber Workshop** is a resource pack that brings the iconic lightsabers from across the Star Wars galaxy to life in Minecraft, utilizing OptiFine CIT _(1.20.2–1.21.4)_ and Vanilla CIT _(1.21.5+)_. This pack introduces a wide variety of lightsabers, designed to resemble the real thing while maintaining a vanilla-like aesthetic.
 
 Explore the galaxy's most legendary weapons by downloading JustTimm's Lightsaber Workshop, available on [Modrinth](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop) and [PlanetMinecraft](https://www.planetminecraft.com/texture-pack/justtimm-s-lightsaber-workshop-5845496/)!
 
