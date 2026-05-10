@@ -1,4 +1,4 @@
-![Header](https://i.imgur.com/ZiFt0Za.png)<br>
+![Header](https://i.imgur.com/wxZfuaH.png)<br>
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![Modrinth Followers](https://img.shields.io/modrinth/followers/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![YouTube](https://img.shields.io/youtube/channel/subscribers/UCV4vHsM-p6GXsJTU-S7GSLQ?style=for-the-badge&logo=youtube&label=YouTube&labelColor=26292F&color=FF0033)](https://www.youtube.com/channel/UCV4vHsM-p6GXsJTU-S7GSLQ)
@@ -35,7 +35,6 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Darth Revan's Lightsaber (Purple)
 - Darth Revan's Lightsaber (Red)
 - Depa Billaba's Lightsaber
-- Devon Izara's Lightsaber (Maul Shadow Lord)
 - Dooku's Lightsaber
 - Eeko-Dio Daki's Lightsaber (Maul Shadow Lord)
 - Eeth Koth's Lightsaber
