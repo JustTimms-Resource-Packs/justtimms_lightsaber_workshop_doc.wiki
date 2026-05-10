@@ -8,6 +8,34 @@
 ## 📝 Changelogs
 
 <p>
+  <span style="font-size: 14px;">+ UPDATE [3.0]</span><br />
+  <span style="font-size: 14px;">By: JustTimm</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Additions</strong></span><br />
+  <span style="font-size: 14px;">- Taron Malicos' Lightsaber</span><br />
+  <span style="font-size: 14px;">- Taron Malicos' Shoto Lightsaber</span><br />
+  <span style="font-size: 14px;">- Devon Izara's Lightsaber</span><br />
+  <span style="font-size: 14px;">- Darth Maul's Lightsaber (Reforged)</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- NOTE: This is the same model as "Darth Maul's Lightsaber (Vengeance)" but with a different texture.</span><br />
+  <span style="font-size: 14px;">- Darth Maul's Shoto Lightsaber (Reforged)</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Changes</strong></span><br />
+  <span style="font-size: 14px;">- Renamed "Darth Maul's Lightsaber (Reforged)" to "Darth Maul's Split Lightsaber (Reforged)".</span><br />
+  <span style="font-size: 14px;">- Changed first person perspective for blocking for all Maul Lightsabers.</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Fixes</strong></span><br />
+  <span style="font-size: 14px;">- Fixed blade model for "Darth Maul's Split Lightsaber (Reforged)".</span>
+</p>
+
+--------------------------------------------------------------------------------
+
+<p>
   <span style="font-size: 14px;">+ UPDATE [2.9.2]</span><br />
   <span style="font-size: 14px;">By: JustTimm</span>
 </p>
