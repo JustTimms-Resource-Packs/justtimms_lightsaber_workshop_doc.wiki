@@ -13,6 +13,11 @@
 </p>
 
 <p>
+  <span style="font-size: 14px;"><strong>Version</strong></span><br />
+  <span style="font-size: 14px;">- Now supports 1.20.2 up to 26.2.</span>
+</p>
+
+<p>
   <span style="font-size: 14px;"><strong>Additions</strong></span><br />
   <span style="font-size: 14px;">- Taron Malicos' Lightsaber</span><br />
   <span style="font-size: 14px;">- Taron Malicos' Shoto Lightsaber</span><br />
@@ -25,7 +30,7 @@
 <p>
   <span style="font-size: 14px;"><strong>Changes</strong></span><br />
   <span style="font-size: 14px;">- Renamed "Darth Maul's Lightsaber (Reforged)" to "Darth Maul's Split Lightsaber (Reforged)".</span><br />
-  <span style="font-size: 14px;">- Changed first person perspective for blocking for all Maul Lightsabers.</span>
+  <span style="font-size: 14px;">- Changed first person perspective for blocking for all Maul's Lightsabers.</span>
 </p>
 
 <p>
