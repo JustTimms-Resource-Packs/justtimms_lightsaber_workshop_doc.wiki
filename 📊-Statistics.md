@@ -25,9 +25,9 @@ These stats show the number of lightsabers available for each type or color. The
 | ⚪ White | 2 |
 | ⚫⚪ Black & White | 1 |
 | 🔴 Red | 27 |
-| 🟠 Red-orange | 1 |
+| 🔴🟠 Red-orange | 1 |
 | 🟡 Yellow | 2 |
-| 🟢 Yellowish Green | 1 |
+| 🟢🟡 Greenish-Yellow | 1 |
 | 🟢 Green  | 11 |
 | 🔵 Blue | 30 |
 | 🟣 Purple | 2 |
