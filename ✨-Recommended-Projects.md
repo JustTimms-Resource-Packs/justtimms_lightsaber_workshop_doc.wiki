@@ -35,3 +35,4 @@ To get the most immersive lightsaber experience, consider pairing this resource 
 - [CORUSCANT | STAR WARS](https://www.planetminecraft.com/project/coruscant-star-wars-map-miniature-v-2-revamped/) by arzwqs _(💰Patreon)_
 - [Star Wars Imperial Outpost](https://www.planetminecraft.com/project/star-wars-imperial-outpost-ember-builds/) by emberbuilds _(💰Patreon)_
 - [Star Wars: Mandalore Adventure Map](https://www.planetminecraft.com/project/star-wars-mandalore-adventure-map/) by VitivYT
+- [Felucia Diorama](https://www.patreon.com/posts/felucia-diorama-159078370) by TomOnMars _(💰Patreon)_
