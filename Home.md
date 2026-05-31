@@ -58,6 +58,17 @@ This is a list of all the items that you can rename in an anvil to get a lightsa
 | Crossbow<br>_"Ezra Bridger's Lightsaber (Padawan)"_ only | Hilt _(Blaster mode)_ | ❌ _#PLANNED_ | ❌ _#PLANNED_ |
 <br>
 
+---
+
+## ⚙️ Mod Support
+This resource pack also has support for the following mods:
+| Mod | 1.20.2-1.21.4 | 1.21.5-26.1.2 | 26.2 |
+|:-:|:-:|:-:|:-:|
+| [Respackopts](https://modrinth.com/mod/respackopts) | ❌ | ✅ | ❌ |
+
+You can find more information [here](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%99%EF%B8%8F-Respackopts)!
+
+---
 ## ❓ FAQ
 <details>
 <summary>Q: Do I need OptiFine or CITResewn for this pack to work?</summary>
