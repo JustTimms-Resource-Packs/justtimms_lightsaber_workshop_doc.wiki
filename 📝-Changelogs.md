@@ -8,6 +8,29 @@
 ## 📝 Changelogs
 
 <p>
+  <span style="font-size: 14px;">+ UPDATE [3.1]</span><br />
+  <span style="font-size: 14px;">By: JustTimm</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Additions</strong></span><br />
+  <span style="font-size: 14px;">- Added support for the Respackopts mod.</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Changes</strong></span><br />
+  <span style="font-size: 14px;">- Made the Dark Saber's blade black section darker.</span><br />
+  <span style="font-size: 14px;">- Changed the texture for the yellow lightsaber blade color.</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Fixes</strong></span><br />
+  <span style="font-size: 14px;">- Fixed a texture issue for "Grand Inquisitor's Lightsaber (Crescent)".</span>
+</p>
+
+--------------------------------------------------------------------------------
+
+<p>
   <span style="font-size: 14px;">+ UPDATE [3.0]</span><br />
   <span style="font-size: 14px;">By: JustTimm</span>
 </p>
