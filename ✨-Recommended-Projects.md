@@ -12,6 +12,7 @@ To get the most immersive lightsaber experience, consider pairing this resource 
 - [Better Combat](https://modrinth.com/mod/better-combat) by ZsoltMolnarrr
 - [Locomotion](https://github.com/Trainguy9512/locomotion/releases) by Trainguy9512 _(Playtesting)_
 - [RP Renames](https://modrinth.com/mod/rp-renames) by HiWord9
+- [Respackopts](https://modrinth.com/mod/respackopts) by JFronny
 
 <br>
 
