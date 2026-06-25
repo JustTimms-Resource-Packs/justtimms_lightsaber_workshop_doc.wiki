@@ -1,3 +1,5 @@
+
+
 ![Header](https://i.imgur.com/xL1HSgi.png)<br>
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![Modrinth Followers](https://img.shields.io/modrinth/followers/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
@@ -6,7 +8,7 @@
 [![Discord](https://img.shields.io/discord/738674569195290734?style=for-the-badge&logo=discord&logoColor=white&label=Discord&labelColor=26292F&color=5865F2)](https://discord.com/invite/runTSv2)
 
 ## 📜 Index
-[Ahsoka Tano](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#ahsoka-tano) • [Anakin Skywalker](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#anakin-skywalker) • [Asajj Ventress](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#asajj-ventress) • [Baylan Skoll](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#baylan-skoll) • [Cal Kestis](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#cal-kestis) • [Caleb Dume](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#caleb-dume--kanan-jarrus) • [Count Dooku](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#count-dooku--lord-tyranus) • [Dark Saber](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#dark-saber) • [Darth Maul](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#darth-maul) • [Darth Vader](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#darth-vader) • [Devon Izara](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#devon-izara) • [Ezra Bridger](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#ezra-bridger) • [Grand Inquisitor](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#grand-inquisuitor) • [Indara](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#indara) • [Jaro Tapal](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#jaro-tapal) • [Jecki Lon](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#jecki-lon) • [Jod Na Nawood](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#tak-rennod--jod-na-nawood--wim) • [Kanan Jarrus](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#caleb-dume--kanan-jarrus) • [Ki-Adi Mundi](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#ki-adi-mundi) • [Kylo Ren](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#kylo-ren) • [Leia Organa](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#leia-organa) • [Lord Tyranus](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#count-dooku--lord-tyranus) • [Luke Skywalker](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#luke-skywalker) • [Mace Windu](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#mace-windu) • [Obi-Wan Kenobi](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#obi-wan-kenobi) • [Pong Krell](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#pong-krell) • [Qimir](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#qimir--the-stranger) • [Qui-Gon Jinn](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#qui-gon-jinn) • [Quinlan Vos](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#quinlan-vos) • [Rey](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#rey) • [Sabine Wren](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#sabrine-wren) • [Savage Opress](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#savage-opress) • [Second Sister](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#second-sister) • [Tak Rennod](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#tak-rennod--jod-na-nawood--wim) • [Taron Malicos](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#taron-malicos) • [The Stranger](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#qimir--the-stranger) • [Torbin](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#torbin) • [Training](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#training) • [Vernestra Rwoh](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#vernestra-rwoh) • [Wim](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#tak-rennod--jod-na-nawood--wim) • [Yoda](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#yoda)
+[Ahsoka Tano](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#ahsoka-tano) • [Anakin Skywalker](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#anakin-skywalker) • [Asajj Ventress](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#asajj-ventress) • [Baylan Skoll](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#baylan-skoll) • [Cal Kestis](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#cal-kestis) • [Caleb Dume](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#caleb-dume--kanan-jarrus) • [Cere Junda]() • [Count Dooku](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#count-dooku--lord-tyranus) • [Dark Saber](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#dark-saber) • [Darth Maul](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#darth-maul) • [Darth Vader](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#darth-vader) • [Devon Izara](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#devon-izara) • [Ezra Bridger](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#ezra-bridger) • [Grand Inquisitor](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#grand-inquisuitor) • [Indara](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#indara) • [Jaro Tapal](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#jaro-tapal) • [Jecki Lon](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#jecki-lon) • [Jod Na Nawood](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#tak-rennod--jod-na-nawood--wim) • [Kanan Jarrus](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#caleb-dume--kanan-jarrus) • [Ki-Adi Mundi](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#ki-adi-mundi) • [Kylo Ren](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#kylo-ren) • [Leia Organa](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#leia-organa) • [Lord Tyranus](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#count-dooku--lord-tyranus) • [Luke Skywalker](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#luke-skywalker) • [Mace Windu](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#mace-windu) • [Obi-Wan Kenobi](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#obi-wan-kenobi) • [Pong Krell](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#pong-krell) • [Qimir](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#qimir--the-stranger) • [Qui-Gon Jinn](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#qui-gon-jinn) • [Quinlan Vos](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#quinlan-vos) • [Revan]() • [Rey](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#rey) • [Sabine Wren](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#sabrine-wren) • [Savage Opress](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#savage-opress) • [Second Sister](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#second-sister) • [Tak Rennod](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#tak-rennod--jod-na-nawood--wim) • [Taron Malicos](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#taron-malicos) • [The Stranger](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#qimir--the-stranger) • [Torbin](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#torbin) • [Training](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#training) • [Vernestra Rwoh](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#vernestra-rwoh) • [Wim](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#tak-rennod--jod-na-nawood--wim) • [Yoda](https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#yoda)
 
 ***
 
@@ -33,13 +35,17 @@
 | **Anakin Skywalker's Lightsaber (Jedi Knight)**<br><br>**Anakin Skywalker's Lightsaber (Red)** | <img src="https://i.imgur.com/tkbSmt1.png" width="121" height="121"> | <img src="https://i.imgur.com/Qv9sRGZ.png" width="192" height="192"> <img src="https://i.imgur.com/SHVYfgf.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
 | V1.0 - V1.2 | `Skywalker Lightsaber` |
 | V1.2.1 - 1.5.1 | `Anakin Skywalker's Lightsaber (Episode III)` |
 | V1.6 | `Anakin Skywalker's Lightsaber (Jedi Knight)` |
+
+</details>
 
 <br>
 
@@ -77,20 +83,27 @@ An overview of lightsaber name changes across various versions of the pack.
 | Name | OFF | ON |
 |:--:|:--:|:--:|
 | **Cal Kestis' Lightsaber (Padawan)** | <img src="https://i.imgur.com/2WAKVLV.png" width="121" height="121"> | <img src="https://i.imgur.com/tRtvcWG.png" width="192" height="192"> |
-| **Cal Kestis' Lightsaber (Rebuild)**<br><br> **Cal Kestis' Lightsaber (Inquisitor)** | <img src="https://i.imgur.com/aYHWS3o.png" width="121" height="121"> | <img src="https://i.imgur.com/ooZXrzj.png" width="192" height="192"> <img src="https://i.imgur.com/mvRSnw0.png" width="192" height="192"> |
+| **Cal Kestis' Lightsaber (Rebuild)** | <img src="https://i.imgur.com/aYHWS3o.png" width="121" height="121"> | <img src="https://i.imgur.com/ooZXrzj.png" width="192" height="192"> |
+| **Cal Kestis' Split Lightsaber (Merged)**<br><br> **Cal Kestis' Lightsaber (Inquisitor)** | <img src="https://i.imgur.com/7pvk4ik.png" width="121" height="121"> | <img src="https://i.imgur.com/rg2imTv.png" width="192" height="192"> <img src="https://i.imgur.com/nVHTVUd.png" width="192" height="192"> |
+| **Cal Kestis' Lightsaber (Merged)** | <img src="https://i.imgur.com/4WC226n.png" width="121" height="121"> | <img src="https://i.imgur.com/eo6IzfP.png" width="192" height="192"> |
+| **Cal Kestis' Shoto Lightsaber (Merged)** | <img src="https://i.imgur.com/lwehGZg.png" width="121" height="121"> | <img src="https://i.imgur.com/fSfHbph.png" width="192" height="192"> |
 | **Cal Kestis' Lightsaber (Survivor)** | <img src="https://i.imgur.com/MbZCpuM.png" width="121" height="121"> | <img src="https://i.imgur.com/SwjJzlR.png" width="192" height="192"> |
 | **Cal Kestis' Shoto Lightsaber (Survivor)** | <img src="https://i.imgur.com/W0vTQBx.png" width="121" height="121"> | <img src="https://i.imgur.com/EpQANIl.png" width="192" height="192"> |
 | **Cal Kestis' Split Lightsaber (Survivor)** | <img src="https://i.imgur.com/PyV13jz.png" width="121" height="121"> | <img src="https://i.imgur.com/pMJvPVW.png" width="192" height="192"> |
 | **Cal Kestis' Lightsaber (Crossguard)** | <img src="https://i.imgur.com/scD5zJK.png" width="121" height="121"> | <img src="https://i.imgur.com/NAzO0uC.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*<br>
-> **Cal Kestis' Lightsaber (Rebuild) & Cal Kestis' Lightsaber (Inquisitor) have the same hilt as Jaro Tapall.*
+> **Cal Kestis' Lightsaber (Rebuild) has the same hilt as Jaro Tapall.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
 | V1.1 - V1.8 | `Cal kestis' Lightsaber` |
 | V1.9 | `Cal kestis' Lightsaber (Rebuild)` |
+
+</details>
 
 <br>
 
@@ -110,10 +123,10 @@ An overview of lightsaber name changes across various versions of the pack.
 
 <br>
 
-### Count Dooku / Lord Tyranus
+### Cere Junda
 | Name | OFF | ON |
 |:--:|:--:|:--:|
-| **Count Dooku's Lightsaber**<br><br>**Lord Tyranus' Lightsaber** | <img src="https://i.imgur.com/J41vJGW.png" width="121" height="121"> | <img src="https://i.imgur.com/REPP4m5.png" width="192" height="192"> |
+| **Cere Junda's Lightsaber (Jedi Knight)** | <img src="https://i.imgur.com/bcYRU2u.png" width="121" height="121"> | <img src="https://i.imgur.com/fGrwfyw.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
 <br>
@@ -144,7 +157,9 @@ An overview of lightsaber name changes across various versions of the pack.
 | **Darth Maul's Split Lightsaber (Reforged)** | <img src="https://i.imgur.com/cA6sovy.png" width="121" height="121"> | <img src="https://i.imgur.com/7rVz7sV.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
@@ -160,6 +175,8 @@ An overview of lightsaber name changes across various versions of the pack.
 |:--:|:--:|
 | V1.4 - V2.9.2 | `Darth Maul's Lightsaber (Reforged)` |
 | V3.0 | `Darth Maul's Split Lightsaber (Reforged)` |
+
+</details>
 
 <br>
 
@@ -199,12 +216,16 @@ An overview of lightsaber name changes across various versions of the pack.
 | **Ezra Bridger's Lightsaber (Nomad)** | <img src="https://i.imgur.com/E3CdFof.png" width="121" height="121"> | <img src="https://i.imgur.com/24ODTrL.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
 | V1.3 - V1.3.1 | `Ezra Bridger's Lightsaber (Blue)` |
 | V1.4 | `Ezra Bridger's Lightsaber (Padawan)` |
+
+</details>
 
 <br>
 
@@ -304,13 +325,17 @@ An overview of lightsaber name changes across various versions of the pack.
 | **Luke Skywalker's Lightsaber (Jedi Knight)** | <img src="https://i.imgur.com/GJHMZV6.png" width="121" height="121"> | <img src="https://i.imgur.com/OMSvR3u.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
 | V1.0 - V1.2 | `Luke Skywalker's Lightsaber` |
 | V1.2.1 - V2.9 | `Luke Skywalker's Lightsaber (Green)` |
 | V2.9.1 | `Luke Skywalker's Lightsaber (Jedi Knight)` |
+
+</details>
 
 <br>
 
@@ -338,12 +363,16 @@ An overview of lightsaber name changes across various versions of the pack.
 | **Obi-Wan Kenobi's Lightsaber (Jedi Master)** | <img src="https://i.imgur.com/3FvRmtQ.png" width="121" height="121"> | <img src="https://i.imgur.com/SXUqTXa.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
 | V1.0 - V1.5.1 | `Obi-Wan Kenobi's Lightsaber (Episode III)` |
 | V1.6 | `Obi-Wan Kenobi's Lightsaber (Jedi Master)` |
+
+</details>
 
 <br>
 
@@ -400,6 +429,19 @@ An overview of lightsaber name changes across various versions of the pack.
 
 <br>
 
+### Revan
+| Name | OFF | ON |
+|:--:|:--:|:--:|
+| **Revan's Lightsaber (Fallen)** | <img src="https://i.imgur.com/uCKoEEB.png" width="121" height="121"> | <img src="https://i.imgur.com/L5UJrI8.png" width="192" height="192"> |
+| **Revan's Lightsaber (Redeemed)** | <img src="https://i.imgur.com/zFcrvCE.png" width="121" height="121"> | <img src="https://i.imgur.com/HsCjLEV.png" width="192" height="192"> |
+> *Blades do not look exactly the same ingame.*
+
+<br>
+
+***
+
+<br>
+
 ### Rey
 | Name | OFF | ON |
 |:--:|:--:|:--:|
@@ -407,7 +449,9 @@ An overview of lightsaber name changes across various versions of the pack.
 | **Rey's Lightsaber (Reforged)** | <img src="https://i.imgur.com/5Lvaq4y.png" width="121" height="121"> | <img src="https://i.imgur.com/LMdHJms.png" width="192" height="192"> |
 > *Blades do not look exactly the same ingame.*
 
-#### 🔄 History
+<details open>
+<summary>🔄 History</summary>
+
 An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
@@ -418,6 +462,8 @@ An overview of lightsaber name changes across various versions of the pack.
 |:--:|:--:|
 | V1.0 - V1.2 | `Skywalker Lightsaber (Reforged)` |
 | V1.2.1 | `Rey's Lightsaber (Reforged)` |
+
+</details>
 
 <br>
 
