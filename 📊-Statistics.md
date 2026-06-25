@@ -24,23 +24,23 @@ These stats show the number of lightsabers available for each type or color. The
 |:-:|:-:|
 | ⚪ White | 2 |
 | ⚫⚪ Black & White | 1 |
-| 🔴 Red | 27 |
+| 🔴 Red | 28 |
 | 🔴🟠 Red-orange | 1 |
 | 🟡 Yellow | 2 |
 | 🟢🟡 Greenish-Yellow | 1 |
-| 🟢 Green  | 11 |
-| 🔵 Blue | 30 |
-| 🟣 Purple | 2 |
+| 🟢 Green  | 12 |
+| 🔵 Blue | 33 |
+| 🟣 Purple | 3 |
 
 ### 🛠️ Lightsaber Type
 | Type | Amount |
 |:-:|:-:|
-| Regular | 63 |
-| Double Blade | 12 |
+| Regular | 68 |
+| Double Blade | 13 |
 | Crossguard | 2 |
 
 |  |  |
 |:-:|:-:|
-| **Total** | 77 |
-| **Unique Lightsaber Hilts** | 60 |
+| **Total** | 83 |
+| **Unique Lightsaber Hilts** | 66 |
 
