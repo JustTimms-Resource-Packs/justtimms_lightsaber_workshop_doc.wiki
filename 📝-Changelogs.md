@@ -8,6 +8,43 @@
 ## 📝 Changelogs
 
 <p>
+  <span style="font-size: 14px;">+ UPDATE [3.2]</span><br />
+  <span style="font-size: 14px;">By: JustTimm</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Version</strong></span><br />
+  <span style="font-size: 14px;">- Now supports 1.20.2 up to 26.3.</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Additions</strong></span><br />
+  <span style="font-size: 14px;">- Revan's Lightsaber (Redeemed)</span><br />
+  <span style="font-size: 14px;">- Revan's Lightsaber (Fallen)</span><br />
+  <span style="font-size: 14px;">- Cere Junda's Lightsaber (Jedi Knight)</span><br />
+  <span style="font-size: 14px;">- Cal Kestis' Split Lightsaber (Merged)</span><br />
+  <span style="font-size: 14px;">- Cal Kestis' Lightsaber (Merged)</span><br />
+  <span style="font-size: 14px;">- Cal Kestis' Shoto Lightsaber (Merged)</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Changes</strong></span><br />
+  <span style="font-size: 14px;">- Updated the model of "Cal Kestis' Lightsaber (Inquisitor)" to use the "Cal Kestis' Split Lightsaber (Merged)" model to match Fallen Order.</span><br />
+  <span style="font-size: 14px;">- Separated the texture files for the following lightsabers (no visual changes):</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Ahsoka Tano's Lightsaber (Green) &amp; Ahsoka Tano's Shoto Lightsaber (Green)</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Ahsoka Tano's Lightsaber (Blue) &amp; Ahsoka Tano's Shoto Lightsaber (Blue)</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Ahsoka Tano's Lightsaber (White) &amp; Ahsoka Tano's Shoto Lightsaber (White)</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Cal Kestis' Lightsaber (Survivor) &amp; Cal Kestis' Shoto Lightsaber (Survivor)</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Fixes</strong></span><br />
+  <span style="font-size: 14px;">- Fixed an issue where shield rotation was incorrect for Minecraft 26.1+.</span>
+</p>
+
+--------------------------------------------------------------------------------
+
+<p>
   <span style="font-size: 14px;">+ UPDATE [3.1]</span><br />
   <span style="font-size: 14px;">By: JustTimm</span>
 </p>
