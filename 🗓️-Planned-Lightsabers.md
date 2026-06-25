@@ -19,9 +19,7 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Bastila Shan's Lightsaber
 - Ben Solo's Lightsaber
 - Cal Kestis' / Jaro Tapal's Lightsaber (Broken)
-- Cal Kestis' Lightsaber (+Cere)
 - Cal Kestis' Lightsaber (Shattered)
-- Cere Junda's Lightsaber
 - Cere Junda's Lightsaber (Survivor)
 - Chandrila Star Line Lightsaber (Star Cruiser)
 - Coleman Trebor's Lightsaber
@@ -32,8 +30,6 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Darth Malak's Lightsaber
 - Darth Maul's Lightsaber (Rebels)
 - Darth Nihilus' lightsaber
-- Darth Revan's Lightsaber (Purple)
-- Darth Revan's Lightsaber (Red)
 - Depa Billaba's Lightsaber
 - Dooku's Lightsaber
 - Eeko-Dio Daki's Lightsaber (Maul Shadow Lord)
