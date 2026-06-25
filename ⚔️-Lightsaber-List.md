@@ -1,5 +1,3 @@
-
-
 ![Header](https://i.imgur.com/xL1HSgi.png)<br>
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/HVjHFmDU?style=for-the-badge&logo=modrinth&logoColor=1BD96A&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
 [![Modrinth Followers](https://img.shields.io/modrinth/followers/HVjHFmDU?style=for-the-badge&logo=modrinth&labelColor=26292F&color=1BD96A)](https://modrinth.com/resourcepack/justtimms-lightsaber-workshop)
