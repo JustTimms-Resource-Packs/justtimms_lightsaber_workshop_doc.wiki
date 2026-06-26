@@ -40,7 +40,7 @@ An overview of lightsaber name changes across various versions of the pack.
 | Version | Name |
 |:--:|:--:|
 | V1.0 - V1.2 | `Skywalker Lightsaber` |
-| V1.2.1 - 1.5.1 | `Anakin Skywalker's Lightsaber (Episode III)` |
+| V1.2.1 - V1.5.1 | `Anakin Skywalker's Lightsaber (Episode III)` |
 | V1.6 | `Anakin Skywalker's Lightsaber (Jedi Knight)` |
 
 </details>
