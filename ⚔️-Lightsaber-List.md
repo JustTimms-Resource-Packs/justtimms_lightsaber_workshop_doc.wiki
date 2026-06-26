@@ -573,5 +573,5 @@ An overview of lightsaber name changes across various versions of the pack.
 > *Blades do not look exactly the same ingame.*
 
 <p align="right">
-  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List#-index">Back to top</a> 🔼
+  <a href="https://github.com/JustTimmsAdditions/justtimms_lightsaber_workshop_doc/wiki/%E2%9A%94%EF%B8%8F-Lightsaber-List">Back to top</a> 🔼
 </p>
