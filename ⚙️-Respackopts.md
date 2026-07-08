@@ -14,7 +14,7 @@ You will see the following pages:
 ---
 
 ### 🎨 Customization
-Here you can change the color of every sing lightsaber in the resource pack.
+Here you can change the color of every single lightsaber in the resource pack.
 
 You can select one of the following colors:
 - 🟣Indigo
