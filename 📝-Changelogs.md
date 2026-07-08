@@ -8,6 +8,29 @@
 ## 📝 Changelogs
 
 <p>
+  <span style="font-size: 14px;">+ UPDATE [3.2.1]</span><br />
+  <span style="font-size: 14px;">By: JustTimm</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Changes</strong></span><br />
+  <span style="font-size: 14px;">- Updated the first-person blocking positions for all lightsabers.</span><br />
+  <span style="font-size: 14px;">- Updated the first-person position of the following lightsabers:</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Cal Kestis' Lightsaber (Crossguard)</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Ezra Bridger's Lightsaber (Green)</span><br />
+  <span style="font-size: 14px;">&nbsp;&nbsp;&nbsp;&nbsp;- Sabine Wren's Lightsaber</span>
+</p>
+
+<p>
+  <span style="font-size: 14px;"><strong>Fixes</strong></span><br />
+  <span style="font-size: 14px;">- Fixed a rendering issue where parts of every lightsaber hilt became invisible in first person due to the lightsaber blade in 26.2.</span><br />
+  <span style="font-size: 14px;">- Fixed the translation for Yoda's Lightsaber in the Respackopts LANG file from "Yoda Lightsaber" to "Yoda's Lightsaber".</span><br />
+  <span style="font-size: 14px;">- Fixed an issue where "Pong Krell's Lightsaber (Green)" was missing files for the Green Single Blade Respackopts customization option.</span>
+</p>
+
+--------------------------------------------------------------------------------
+
+<p>
   <span style="font-size: 14px;">+ UPDATE [3.2]</span><br />
   <span style="font-size: 14px;">By: JustTimm</span>
 </p>
