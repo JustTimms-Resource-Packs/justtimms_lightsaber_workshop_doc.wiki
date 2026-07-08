@@ -61,4 +61,4 @@ You can also select presets. With these all lightsabers will change every saber 
 ---
 
 ### 🔧 Settings
-In the settings tab you can enable or desible certain items.
+In the settings tab you can enable or disable certain items.
