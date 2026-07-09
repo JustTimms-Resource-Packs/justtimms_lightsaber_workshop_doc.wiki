@@ -11,6 +11,10 @@
 ***
 
 ## 🧑‍🤝‍🧑 Charackters
+
+> [!NOTE]
+> Keep in mind that all names are case-sensitive!
+
 ### Ahsoka Tano
 | Name | OFF | ON |
 |:--:|:--:|:--:|
