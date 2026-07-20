@@ -13,7 +13,7 @@
 ## 🧑‍🤝‍🧑 Charackters
 
 > [!NOTE]
-> Keep in mind that all names are case-sensitive!
+> Keep in mind that all names are case-sensitive in 1.21.5+!
 
 ### Ahsoka Tano
 | Name | OFF | ON |
