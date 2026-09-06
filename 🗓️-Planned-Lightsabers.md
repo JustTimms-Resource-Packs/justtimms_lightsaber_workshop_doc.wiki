@@ -64,6 +64,8 @@ Here are all the lightsabers I have planned for future updates _(names are not f
 - Sifo-Dyas' Lightsaber
 - Stellan Gios's Lightsaber
 - Tasi Lowa's Lightsaber
+- Tel-Rea Vokoss' Lightsaber (Blue)
+- Tel-Rea Vokoss' Lightsaber (Green)
 - Tera Sinube's Lightsaber
 - Third Sister's Lightsaber / Trilla's Lightsaber
 - Yaddle's Lightsaber
