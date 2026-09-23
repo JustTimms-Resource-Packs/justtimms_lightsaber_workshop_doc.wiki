@@ -107,3 +107,35 @@ You are **NOT** allowed to:
 - Redistribute edited assets from the pack without permission and credit.
 
 Thanks in advance.
+
+<br>
+
+## 🚧 Other Projects
+
+<table>
+  <!-- JustTimm's Enhanced Hud -->
+  <tr>
+    <td width="175" align="center" valign="middle">
+      <a href="https://modrinth.com/resourcepack/justtimms-enhanced-hud">
+        <img src="https://i.imgur.com/kIsWQhQ.png" width="70" alt="JustTimm's Enhanced Hud">
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://modrinth.com/resourcepack/justtimms-enhanced-hud"><strong>JustTimm's Enhanced Hud</strong></a><br>
+      Enhances Minecraft’s HUD with more detail and improved colors while staying true to the vanilla style.
+    </td>
+  </tr>
+
+  <!-- JustTimm's Enhanced Colors -->
+  <tr>
+    <td width="175" align="center" valign="middle">
+      <a href="https://modrinth.com/resourcepack/justtimms-enhanced-colors">
+        <img src="https://i.imgur.com/O1XjXaX.png" width="70" alt="JustTimm's Enhanced Colors">
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://modrinth.com/resourcepack/justtimms-enhanced-colors"><strong>JustTimm's Enhanced Colors</strong></a><br>
+      Enhances biome colors to make each biome feel more unique and stand out.
+    </td>
+  </tr>
+</table>
